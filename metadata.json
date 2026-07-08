@@ -1,0 +1,6 @@
+{
+  "name": "Pizza Point",
+  "description": "Premium, modern website for Pizza Point, the famous pizza restaurant in Guru Nanak Nagar, Jammu, featuring an interactive menu, photo gallery, YouTube integrations, and seamless WhatsApp ordering.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

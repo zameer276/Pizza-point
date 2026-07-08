@@ -1,0 +1,263 @@
+{
+  "restaurantInfo": {
+    "name": "Pizza Point",
+    "address": "Sector-14, Guru Nanak Nagar, Jammu, Jammu and Kashmir 180001",
+    "whatsappNumber": "+91 70068 02515",
+    "whatsappUrl": "https://wa.me/917006802515?text=Hi%20Pizza%20Point!%20I%20would%20like%20to%20order.",
+    "youtubeChannel": "https://youtube.com/@pizzapointjammu5867?si=5FwQA8emwWfs2yHH",
+    "openingHours": {
+      "weekdays": "11:00 AM - 11:00 PM",
+      "weekends": "11:00 AM - 11:30 PM"
+    }
+  },
+  "categories": [
+    "Veg Pizza",
+    "Chicken Pizza",
+    "Cheese Burst",
+    "Garlic Bread",
+    "Burgers",
+    "Pasta",
+    "Fries",
+    "Beverages",
+    "Desserts"
+  ],
+  "items": [
+    {
+      "id": "veg-1",
+      "name": "Classic Margherita Pizza",
+      "description": "Premium mozzarella cheese with our house-special tangy pizza sauce, topped with fresh basil and premium olive oil.",
+      "price": 199,
+      "category": "Veg Pizza",
+      "isVeg": true,
+      "image": "https://images.unsplash.com/photo-1604068549290-dea0e4a305ca?auto=format&fit=crop&q=80&w=600",
+      "rating": 4.9,
+      "prepTime": "15 mins",
+      "isBestSeller": true
+    },
+    {
+      "id": "veg-2",
+      "name": "Paneer Tikka Passion",
+      "description": "Juicy cubes of marinated tandoori paneer, red onions, capsicum, and golden sweet corn, drizzled with spicy mint mayo.",
+      "price": 279,
+      "category": "Veg Pizza",
+      "isVeg": true,
+      "image": "https://images.unsplash.com/photo-1571407970349-bc81e7e96d47?auto=format&fit=crop&q=80&w=600",
+      "rating": 4.8,
+      "prepTime": "20 mins",
+      "isSpicy": true,
+      "isBestSeller": true
+    },
+    {
+      "id": "veg-3",
+      "name": "Garden Fresh Supreme",
+      "description": "A colorful loaded feast of crisp bell peppers, handpicked farm onions, ripe tomatoes, black olives, sweet corn, and mushrooms.",
+      "price": 249,
+      "category": "Veg Pizza",
+      "isVeg": true,
+      "image": "https://images.unsplash.com/photo-1513104890138-7c749659a591?auto=format&fit=crop&q=80&w=600",
+      "rating": 4.7,
+      "prepTime": "18 mins"
+    },
+    {
+      "id": "chk-1",
+      "name": "Butter Chicken Delight",
+      "description": "Rich makhani gravy base topped with succulent pieces of butter-roasted tandoori chicken, fresh onions, and fresh cream dollops.",
+      "price": 329,
+      "category": "Chicken Pizza",
+      "isVeg": false,
+      "image": "https://images.unsplash.com/photo-1590947132387-155cc02f3212?auto=format&fit=crop&q=80&w=600",
+      "rating": 4.9,
+      "prepTime": "22 mins",
+      "isBestSeller": true
+    },
+    {
+      "id": "chk-2",
+      "name": "Spicy Chicken Pepperoni",
+      "description": "Generous layers of premium chicken pepperoni, jalapenos, and mozzarella cheese with a dash of chili flakes and oregano.",
+      "price": 349,
+      "category": "Chicken Pizza",
+      "isVeg": false,
+      "image": "https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?auto=format&fit=crop&q=80&w=600",
+      "rating": 4.8,
+      "prepTime": "18 mins",
+      "isSpicy": true
+    },
+    {
+      "id": "chk-3",
+      "name": "Hot BBQ Chicken BBQ",
+      "description": "Smoky BBQ chicken chunks, sweet caramelised onions, crunchy jalapenos, and premium mozzarella on a golden crust.",
+      "price": 319,
+      "category": "Chicken Pizza",
+      "isVeg": false,
+      "image": "https://images.unsplash.com/photo-1513104890138-7c749659a591?auto=format&fit=crop&q=80&w=600",
+      "rating": 4.6,
+      "prepTime": "20 mins"
+    },
+    {
+      "id": "cb-1",
+      "name": "Double Cheese Burst Ultimate",
+      "description": "A legendary pizza crust overflowing with liquid creamy cheese, layered with extra mozzarella on top for a massive stretch.",
+      "price": 379,
+      "category": "Cheese Burst",
+      "isVeg": true,
+      "image": "https://images.unsplash.com/photo-1593560708920-61dd98c46a4e?auto=format&fit=crop&q=80&w=600",
+      "rating": 4.9,
+      "prepTime": "20 mins",
+      "isBestSeller": true
+    },
+    {
+      "id": "cb-2",
+      "name": "Cheese Burst Veggie Loaded",
+      "description": "Liquid cheese core crust topped with a supreme combination of mushrooms, sweet corn, black olives, capsicum, and golden cheese.",
+      "price": 399,
+      "category": "Cheese Burst",
+      "isVeg": true,
+      "image": "https://images.unsplash.com/photo-1628840042765-356cda07504e?auto=format&fit=crop&q=80&w=600",
+      "rating": 4.8,
+      "prepTime": "22 mins"
+    },
+    {
+      "id": "gb-1",
+      "name": "Supreme Cheesy Garlic Bread",
+      "description": "Freshly baked warm baguettes brushed with rich garlic butter, loaded with melted mozzarella, and seasoned with dynamic herbs.",
+      "price": 149,
+      "category": "Garlic Bread",
+      "isVeg": true,
+      "image": "https://images.unsplash.com/photo-1573145959142-ede05afb71d7?auto=format&fit=crop&q=80&w=600",
+      "rating": 4.8,
+      "prepTime": "12 mins",
+      "isBestSeller": true
+    },
+    {
+      "id": "gb-2",
+      "name": "Spicy Jalapeno Garlic Pull-Apart",
+      "description": "Artisanal dough loops filled with melting cheese, brushed with olive oil, spiced jalapenos, and dynamic roasted garlic flavor.",
+      "price": 169,
+      "category": "Garlic Bread",
+      "isVeg": true,
+      "image": "https://images.unsplash.com/photo-1619535860434-ba1d8fa12536?auto=format&fit=crop&q=80&w=600",
+      "rating": 4.7,
+      "prepTime": "15 mins",
+      "isSpicy": true
+    },
+    {
+      "id": "bgr-1",
+      "name": "Crispy Paneer Burger",
+      "description": "Crisp spiced cottage cheese patty, crunchy lettuce, juicy tomatoes, and our signature rich burger sauce in toasted brioche buns.",
+      "price": 119,
+      "category": "Burgers",
+      "isVeg": true,
+      "image": "https://images.unsplash.com/photo-1550547660-d9450f859349?auto=format&fit=crop&q=80&w=600",
+      "rating": 4.7,
+      "prepTime": "12 mins"
+    },
+    {
+      "id": "bgr-2",
+      "name": "Double Cheese Crunch Burger",
+      "description": "Crisp vegetable patty, double slices of Cheddar cheese, pickles, and our signature secret dynamic burger relish sauce.",
+      "price": 139,
+      "category": "Burgers",
+      "isVeg": true,
+      "image": "https://images.unsplash.com/photo-1568901346375-23c9450c58cd?auto=format&fit=crop&q=80&w=600",
+      "rating": 4.8,
+      "prepTime": "10 mins",
+      "isBestSeller": true
+    },
+    {
+      "id": "pst-1",
+      "name": "Classic Creamy White Sauce Pasta",
+      "description": "Penne pasta tossed in an ultra-velvety cream cheese sauce, sautéed fresh mushrooms, bell peppers, baby corn, and premium herbs.",
+      "price": 189,
+      "category": "Pasta",
+      "isVeg": true,
+      "image": "https://images.unsplash.com/photo-1645112411341-6c4fd023714a?auto=format&fit=crop&q=80&w=600",
+      "rating": 4.8,
+      "prepTime": "15 mins",
+      "isBestSeller": true
+    },
+    {
+      "id": "pst-2",
+      "name": "Red Sauce Arrabiata Penne",
+      "description": "Penne pasta tossed in a robust fiery tomato sauce, garnished with dynamic garlic flakes, fresh basil, and shaved parmesan.",
+      "price": 179,
+      "category": "Pasta",
+      "isVeg": true,
+      "image": "https://images.unsplash.com/photo-1563379091339-03b21ab4a4f8?auto=format&fit=crop&q=80&w=600",
+      "rating": 4.6,
+      "prepTime": "15 mins",
+      "isSpicy": true
+    },
+    {
+      "id": "fr-1",
+      "name": "Peri Peri Crispy Fries",
+      "description": "Super crispy golden potato sticks dusted with hot African peri-peri spices. Served with a cool, creamy garlic aioli.",
+      "price": 99,
+      "category": "Fries",
+      "isVeg": true,
+      "image": "https://images.unsplash.com/photo-1573080496219-bb080dd4f877?auto=format&fit=crop&q=80&w=600",
+      "rating": 4.8,
+      "prepTime": "8 mins",
+      "isSpicy": true,
+      "isBestSeller": true
+    },
+    {
+      "id": "fr-2",
+      "name": "Cheesy Pizza Loaded Fries",
+      "description": "A heavy platter of crispy fries topped with dynamic pizza sauce, melted mozzarella cheese, chopped capsicum, and olives.",
+      "price": 159,
+      "category": "Fries",
+      "isVeg": true,
+      "image": "https://images.unsplash.com/photo-1576107232684-1279f390859f?auto=format&fit=crop&q=80&w=600",
+      "rating": 4.9,
+      "prepTime": "10 mins",
+      "isBestSeller": true
+    },
+    {
+      "id": "bev-1",
+      "name": "Premium Cold Coffee",
+      "description": "Chilled dynamic brew blended with creamy full-cream milk, fresh cocoa powder, and topped with a scoop of vanilla ice cream.",
+      "price": 109,
+      "category": "Beverages",
+      "isVeg": true,
+      "image": "https://images.unsplash.com/photo-1541658016709-82535e94bc69?auto=format&fit=crop&q=80&w=600",
+      "rating": 4.7,
+      "prepTime": "5 mins"
+    },
+    {
+      "id": "bev-2",
+      "name": "Fresh Mint Mojito",
+      "description": "A super refreshing fizzy mocktail made with muddled fresh garden mint leaves, lime wedges, sugar syrup, and crushed ice.",
+      "price": 89,
+      "category": "Beverages",
+      "isVeg": true,
+      "image": "https://images.unsplash.com/photo-1513558161293-cdaf765ed2fd?auto=format&fit=crop&q=80&w=600",
+      "rating": 4.8,
+      "prepTime": "5 mins",
+      "isBestSeller": true
+    },
+    {
+      "id": "des-1",
+      "name": "Sizzling Chocolate Brownie",
+      "description": "Warm fudgy chocolate brownie topped with a scoop of premium vanilla bean ice cream and hot chocolate fudge syrup.",
+      "price": 149,
+      "category": "Desserts",
+      "isVeg": true,
+      "image": "https://images.unsplash.com/photo-1606313564200-e75d5e30476c?auto=format&fit=crop&q=80&w=600",
+      "rating": 4.9,
+      "prepTime": "10 mins",
+      "isBestSeller": true
+    },
+    {
+      "id": "des-2",
+      "name": "Warm Choco Lava Cake",
+      "description": "Indulgent and decadent individual chocolate cake with a gooey, warm chocolate core that flows beautifully.",
+      "price": 119,
+      "category": "Desserts",
+      "isVeg": true,
+      "image": "https://images.unsplash.com/photo-1578985545062-69928b1d9587?auto=format&fit=crop&q=80&w=600",
+      "rating": 4.9,
+      "prepTime": "8 mins",
+      "isBestSeller": true
+    }
+  ]
+}
